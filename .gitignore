@@ -1,0 +1,19 @@
+# 비밀 값 (Wi-Fi 비밀번호, API 키) — 절대 올리지 않습니다
+secrets.h
+.env
+.env.*
+!.env.example
+
+# PlatformIO 빌드 산출물
+.pio/
+build/
+
+# 운영체제, 편집기
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# 3D 프린터 출력용 변환 파일 (원본 STL 만 올립니다)
+*.gcode
+*.hvs
