@@ -131,9 +131,18 @@ Full troubleshooting notes: [docs/troubleshooting.md](docs/troubleshooting.md)
 
 ## Retrospective
 
-- **Keep** — [what went well and you would do again]
-- **Regret** — [what is still missing or you would do differently]
-- **Try** — [what you want to add or improve next]
+**Keep**
+
+- [what went well and you would do again]
+- [another thing worth keeping]
+
+**Regret**
+
+- [what is still missing or you would do differently]
+
+**Try**
+
+- [what you want to add or improve next]
 
 ## What I Learned
 
