@@ -24,7 +24,7 @@
 
 - [ ] GitHub에 로그인하고, 이 템플릿 저장소에서 **Use this template → Create a new repository** 를 누릅니다.
 - [ ] **Owner** 는 내 계정으로 고릅니다.
-- [ ] **Repository name** 은 영어 소문자와 `-` 로 짓습니다. 예: `smart-bike-light`, `line-tracer-car`
+- [ ] **Repository name** 은 영어 소문자와 `-` 로 짓습니다. 예: `smart-plant-pot`, `line-tracer-car`
 - [ ] 공개 범위를 고릅니다. 만드는 동안은 **Private**, 포트폴리오로 보여 줄 때 **Public** 으로 바꿔도 됩니다.
 - [ ] 저장소를 내 컴퓨터로 내려받아(clone) VS Code로 엽니다.
 - [ ] `platformio.ini` 에서 내 보드에 맞는 설정 하나만 남깁니다.
