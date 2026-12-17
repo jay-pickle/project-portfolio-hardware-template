@@ -15,7 +15,8 @@
 | `cad/` | 3D 출력 파일(STL), 도면 |
 | `docs/devlog.md` | 주차별 작업 기록 |
 | `docs/troubleshooting.md` | 문제와 해결 과정 기록 |
-| `docs/test-log.md` | 측정과 시험 기록 |
+| `docs/test-log.md` | 목표를 정해 확인한 시험 기록 |
+| `docs/measurements/` | 측정한 날의 기록. 하루에 파일 하나이며, 처음 측정한 날 만듭니다. |
 | `docs/images/` | 완성 사진, 제작 과정 사진, 구조도 |
 
 웹 화면이나 앱이 함께 있는 프로젝트는 `app/` 폴더를 만들어 그 코드를 넣습니다.
@@ -35,6 +36,7 @@
 ## 2. 프로젝트를 하는 동안
 
 - [ ] 작업한 날마다 `docs/devlog.md` 에 한 칸을 적고, 그날의 모습을 사진으로 남깁니다. 완성하고 나면 중간 과정은 다시 찍을 수 없습니다.
+- [ ] 측정한 날은 `docs/measurements/week-02.md` 처럼 그 주 번호로 파일을 만들어 측정 표를 넣고, `docs/devlog.md` 의 그 주에 링크를 겁니다. 포트폴리오 에디터를 쓰면 「작업 기록」의 「+ 측정 기록」에 붙여 넣을 때 저절로 됩니다.
 - [ ] 문제가 생기면 그날 `docs/troubleshooting.md` 에 증상과 확인해 본 것을 적어 둡니다.
 - [ ] 핀을 정하거나 바꾸면 `include/pins.h` 와 `hardware/wiring.md` 를 함께 고칩니다.
 - [ ] 부품을 더하거나 바꾸면 `hardware/BOM.md` 를 고칩니다.
